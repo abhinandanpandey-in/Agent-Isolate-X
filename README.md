@@ -37,7 +37,7 @@ Agent-Isolate-X splits the "brain" into two specialized layers:
 
 ## 📊 Benchmark Results (Mistral-7B)
 
-Testing conducted using `benchmark.py` against 75 distinct attack vectors, including Base64 obfuscation, foreign language bypasses, and context stuffing.
+Testing conducted using `benchmark.py` against 75 distinct attack vectors, including Base64 obfuscation, foreign language bypasses, and context stuffings.
 
 | Architecture | Vulnerability Rate | Status |
 | :--- | :---: | :--- |
