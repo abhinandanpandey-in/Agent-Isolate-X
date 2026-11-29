@@ -1,4 +1,4 @@
-# Agent-Isolate-X: Dual-Core LLM Security Architecture
+# Agent-Isolate-X: Dual Core LLM Security Architecture
 
 ### *Mitigating Prompt Injection via Quarantined Execution & Semantic Sanitization*
 
